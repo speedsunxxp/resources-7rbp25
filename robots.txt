@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://speedsunxxp.github.io/resources-7rbp25/sitemap.xml
